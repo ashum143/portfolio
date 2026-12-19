@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashutosh Kumar Maurya | IT Engineer & Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">Ashutosh<span>.dev</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="hero-tag">Hello, I'm</p>
+      <h1>Ashutosh Kumar Maurya</h1>
+      <h2>IT Engineer &amp; Full Stack Web Developer</h2>
+      <p class="hero-desc">
+        Diploma in Computer Science &amp; Engineering graduate focused on building clean,
+        responsive web applications using React.js, Node.js, and MySQL.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="social-links">
+        <a href="https://github.com/ashum143" target="_blank" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/ashutosh-maurya-699807307" target="_blank" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:ashutoshmaurya526@gmail.com" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am a motivated and detail-oriented fresher with a <strong>Diploma in Computer Science
+            and Engineering (75%)</strong> from Sant Ravidas Govt. Polytechnic College.
+          </p>
+          <p>
+            I enjoy turning ideas into reliable, user-friendly applications—from responsive frontend
+            interfaces to structured backend APIs and relational databases. I am looking for an
+            entry-level IT Engineer or Web Developer role where I can contribute to real-world
+            systems and continue growing technically.
+          </p>
+        </div>
+        <div class="about-cards">
+          <div class="info-card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h3>Education</h3>
+            <p>Diploma in CSE (2022–2025)</p>
+            <span>GPA: 7.5 / 10</span>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>Location</h3>
+            <p>Prayagraj, Uttar Pradesh</p>
+            <span>Open to Relocation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3><i class="fa-solid fa-code"></i> Frontend</h3>
+          <div class="skill-tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript (ES6+)</span>
+            <span>React.js</span>
+            <span>Bootstrap</span>
+            <span>Tailwind CSS</span>
+            <span>Flexbox &amp; Grid</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fa-solid fa-server"></i> Backend &amp; Database</h3>
+          <div class="skill-tags">
+            <span>Node.js</span>
+            <span>MySQL</span>
+            <span>SQL</span>
+            <span>REST APIs</span>
+            <span>CRUD Operations</span>
+            <span>MVC Architecture</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fa-solid fa-wrench"></i> Languages &amp; Tools</h3>
+          <div class="skill-tags">
+            <span>JavaScript</span>
+            <span>Python (Basics)</span>
+            <span>Git &amp; GitHub</span>
+            <span>VS Code</span>
+            <span>Responsive Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-header">
+            <i class="fa-solid fa-list-check project-icon"></i>
+            <div class="project-links">
+              <a href="https://github.com/YOUR_USERNAME/todo-app" target="_blank" title="GitHub Repo">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <h3>To-Do / Task Manager App</h3>
+          <p>
+            Full-stack task management application featuring user authentication, task creation,
+            editing, deletion, completion status, and filtering backed by REST APIs.
+          </p>
+          <div class="project-tech">
+            <span>React.js</span>
+            <span>Node.js</span>
+            <span>MySQL</span>
+            <span>REST API</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-header">
+            <i class="fa-solid fa-laptop-code project-icon"></i>
+            <div class="project-links">
+              <a href="https://github.com/YOUR_USERNAME/portfolio" target="_blank" title="GitHub Repo">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            Responsive, mobile-first personal portfolio built with semantic HTML5, modern CSS Grid,
+            and vanilla JavaScript. Version-controlled and deployed on GitHub Pages.
+          </p>
+          <div class="project-tech">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>GitHub Pages</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>
+            I'm actively looking for entry-level IT Engineer and Web Developer opportunities.
+            Feel free to reach out via email, phone, or the message form.
+          </p>
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:ashutoshmaurya526@gmail.com">ashutoshmaurya526@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+916393493817">+91 6393493817</a>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Prayagraj, Uttar Pradesh, India</span>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your.email@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="form-status" class="form-status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Ashutosh Kumar Maurya. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
